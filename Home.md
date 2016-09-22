@@ -2,7 +2,7 @@
 
 Welcome to the MyDrive wiki! The main goal of the MyDrive application is to support a transactional file system. The MyDrive application allows the creation and manipulation of several types of files: text, applications, and shortcuts. As the file system is hierarchical a directory is a file that may contain other files. The users of the application may interact with one another through the modification of files shared between them.
 
-###### UML class diagram of the application domain: ![]([[myDrive.png]])
+###### UML class diagram of the application domain: ![][[myDrive.png]]
 
 ##### Project Management
 
