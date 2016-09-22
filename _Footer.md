@@ -1,7 +1,7 @@
 ### **current stable**
 
-[[[release-v3.1-blue.png]]](https://github.com/tecnico-softeng/es16tg_12-project/releases/tag/R_3.1)
-[[[release-v3.0-blue.png]]](https://github.com/tecnico-softeng/es16tg_12-project/releases/tag/R_3)
+[[[release-v3.1-blue.png]]](https://github.com/tiagomestreteixeira/MyDrive/archive/R_3.1.zip)
+[[[release-v3.0-blue.png]]](https://github.com/tiagomestreteixeira/MyDrive/archive/R_3.1.zip)
 
 -------------
 _older versions_
