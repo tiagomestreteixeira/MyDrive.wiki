@@ -1,6 +1,6 @@
 ## Third Sprint
 
-######Members:  
+###### Members:  
 [57422 Tiago Teixeira](https://github.com/tiagomestreteixeira)  
 [63576 Renato Lourinho](https://github.com/RenatoL)  
 [63535 João Miguel](https://github.com/joaomiguel-ist)  
@@ -8,10 +8,10 @@
 [65907 Ivan Santos](https://github.com/vanil90)  
 [66355 André Ascenção](https://github.com/andrefsascensao)  
 
-######UML:  
+###### UML:  
 ![](https://github.com/tecnico-softeng/es16tg_12-project/blob/master/info/myDrive.png)
 
-######Backlog:
+###### Backlog:
 * [Create new User type, Guest](https://github.com/tecnico-softeng/es16tg_12-project/issues/86)
 * [Presentation Layer](https://github.com/tecnico-softeng/es16tg_12-project/issues/85)
 * [Execute File Service](https://github.com/tecnico-softeng/es16tg_12-project/issues/84)
