@@ -9,7 +9,7 @@
 [66355 André Ascenção](https://github.com/andrefsascensao)  
 
 ###### UML:  
-![](https://github.com/tecnico-softeng/es16tg_12-project/blob/master/info/myDrive.png)
+[[myDrive.png]]
 
 ###### Backlog:
 * [Create new User type, Guest](https://github.com/tecnico-softeng/es16tg_12-project/issues/86)
