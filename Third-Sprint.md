@@ -17,7 +17,7 @@
 * [Execute File Service](https://github.com/tecnico-softeng/es16tg_12-project/issues/84)
 * [Logout Service](https://github.com/tecnico-softeng/es16tg_12-project/issues/140)
 * [Import XML Service](https://github.com/tecnico-softeng/es16tg_12-project/issues/130)
-* [Cleanup Service] (https://github.com/tecnico-softeng/es16tg_12-project/issues/170)
+* [Cleanup Service](https://github.com/tecnico-softeng/es16tg_12-project/issues/170)
 * [Add Variable Service](https://github.com/tecnico-softeng/es16tg_12-project/issues/83)
 * [User and Root Changes](https://github.com/tecnico-softeng/es16tg_12-project/issues/82)
 * [Application Testing](https://github.com/tecnico-softeng/es16tg_12-project/issues/122)
