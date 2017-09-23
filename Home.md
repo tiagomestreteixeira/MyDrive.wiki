@@ -6,12 +6,12 @@ Welcome to the MyDrive wiki! The main goal of the MyDrive application is to supp
 
 ##### Project Management
 
-1. [First Sprint](https://github.com/tecnico-softeng/es16tg_12-project/wiki/First-Sprint)
-2. [Second Sprint](https://github.com/tecnico-softeng/es16tg_12-project/wiki/Second-Sprint)
+1. [[First Sprint]]
+2. [[Second Sprint]]
 	*	[Week 1](2S1)
 	*	[Week 2](2S2)
 	* 	[Week 3](2S3)
-3. [Third Sprint](https://github.com/tecnico-softeng/es16tg_12-project/wiki/Third-Sprint)
+3. [[Third Sprint]]
 	*	[Week 1](3S1)
 	*	[Week 2](3S2)
 	* 	[Week 3](3S3)  	
